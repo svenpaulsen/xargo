@@ -163,7 +163,7 @@ fn run(cargo_mode: XargoMode) -> Result<Option<ExitStatus>> {
                 bail!(
                     "Xargo doesn't support files as an argument to --target. \
                      Use `--target foo` instead of `--target foo.json`."
-                )
+                );
             } else if triple == meta.host {
                 Some(CompilationMode::Native(meta.host.clone()))
             } else {
